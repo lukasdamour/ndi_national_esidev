@@ -28,19 +28,23 @@
                         </button>
                         <div id="search-suggestions" class="suggestions-dropdown"></div>
                     </div>
+<button id="reconnect-button" style="display:none;" onclick="window.location.href='snake_reseau/index.html'">
+    Accéder à la page spéciale
+</button>
 
                     <div class="faq-dropdown-container">
-                        <h3>Questions Fréquentes (Accès Rapide)</h3>
+                        <h3>Exemple de questions</h3>
                         <div id="faq-results-list"></div>
                         <div class="accordion-item" data-question="mot de passe">
-                            <button class="faq-link">Comment puis-je réinitialiser mon mot de passe ?</button>
+                            <button class="faq-link">Mon PC sous Windows est soudainement très lent, comment l'optimiser  ?</button>
                         </div>
                         <div class="accordion-item" data-question="modes de paiement">
-                            <button class="faq-link">Quels sont les modes de paiement acceptés ?</button>
+                            <button class="faq-link">Mon ordinateur portable surchauffe, que puis faire ?</button>
                         </div>
                         <div class="accordion-item" data-question="support client">
-                            <button class="faq-link">Comment contacter le support client ?</button>
+                            <button class="faq-link">La batterie de mon téléphone ne tient plus ?</button>
                         </div>
+
                     </div>
                     <script src="global_search.js"></script>
                 </div>
@@ -65,10 +69,8 @@
             <a href="jeu.html" class="btn-primary">Appliques tu la démarche NIRD</a>
 
             <a href="productivite.html" class="btn-primary">La Boîte à Outils NIRD</a>
-        </div>
-
-
-                <!-- SECTION EXPLICATION NIRD POUR LES CURIEUX -->
+        </div>  
+	<!-- SECTION EXPLICATION NIRD POUR LES CURIEUX -->
         <section class="info-panels" id="nird">
             <h2 class="info-title">La démarche NIRD, c’est quoi ?</h2>
             <div class="panels-grid">
@@ -193,7 +195,7 @@
                 </div>
             </div>
         </section>
-        <footer class="site-footer">
+	 <footer class="site-footer">
             <p>&copy; 2025 ESI'DEV</p>
             <p>
                 Ce site est un logiciel libre sous licence
@@ -201,9 +203,41 @@
                 <br>
                 <span class="source-link">
                 Code source disponible sur
-                <a href="https://github.com/lukasdamour/ndi_national_esidev" target="_blank">Github</a>
+                <a href="#" target="_blank">La Forge Éducation</a>
             </span>
             </p>
         </footer>
+	<script>
+            let offlineTimer = null;
+let wasOfflineLongEnough = false;
+
+window.addEventListener("offline", () => {
+    console.log("Déconnexion détectée. Début du timer…");
+
+    offlineTimer = setTimeout(() => {
+        wasOfflineLongEnough = true;
+        console.log("10 secondes offline atteintes.");
+    }, 10000); // 10 sec
+});
+
+window.addEventListener("online", () => {
+    console.log("Connexion rétablie.");
+
+    // Si le timer existait, on l'annule
+    if (offlineTimer) {
+        clearTimeout(offlineTimer);
+        offlineTimer = null;
+    }
+
+    // Si l'utilisateur a été hors-ligne assez longtemps
+    if (wasOfflineLongEnough) {
+        document.getElementById("reconnect-button").style.display = "block";
+        console.log("Bouton affiché car déconnexion > 10s !");
+    }
+
+    // On réinitialise pour les prochains cycles
+    wasOfflineLongEnough = false;
+});
+</script>
     </body>
 </html>
