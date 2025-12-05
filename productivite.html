@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Boîte à Outils NIRD - Logiciels Libres</title>
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="Style/productivite.css">
+    <script defer src="productivite.js"></script>
+</head>
+<body>
+
+<header>
+    <img src="img/logo+text512px.png" alt="Logo">
+    <h1>La Boîte à Outils Libre</h1>
+</header>
+
+<div class="page-center">
+    <div class="home-button-container">
+        <a href="index.html" class="home-button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            Retour à l'Accueil
+        </a>
+    </div>
+
+    <div class="intro-text">
+        <p>Choisissez votre mentalité et découvrez les alternatives gratuites. Cliquez sur une carte pour voir tous les outils disponibles.</p>
+    </div>
+
+    <div class="mentality-grid">
+
+        <div class="mentality-card" onclick="openModal('modal-trend', event)">
+            <div class="card-header">
+                <span class="icon">✨</span>
+                <h2>Tendances</h2>
+                <p class="subtitle">Les pépites du moment</p>
+            </div>
+            <div class="software-list">
+                <a href="https://penpot.app/" target="_blank" class="software-item">
+                    <span class="sw-name">Penpot</span>
+                    <span class="sw-alt">Design (Alter. Figma)</span>
+                </a>
+                <a href="https://localsend.org/" target="_blank" class="software-item">
+                    <span class="sw-name">LocalSend</span>
+                    <span class="sw-alt">Partage (Alter. AirDrop)</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-prod', event)">
+            <div class="card-header">
+                <span class="icon">🚀</span>
+                <h2>Productivité</h2>
+                <p class="subtitle">S'organiser & Travailler</p>
+            </div>
+            <div class="software-list">
+                <a href="https://fr.libreoffice.org/" target="_blank" class="software-item">
+                    <span class="sw-name">LibreOffice</span>
+                    <span class="sw-alt">Suite Bureautique</span>
+                </a>
+                <a href="https://joplinapp.org/" target="_blank" class="software-item">
+                    <span class="sw-name">Joplin</span>
+                    <span class="sw-alt">Prise de notes</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-crea', event)">
+            <div class="card-header">
+                <span class="icon">🎨</span>
+                <h2>Créativité</h2>
+                <p class="subtitle">Dessiner & Retoucher</p>
+            </div>
+            <div class="software-list">
+                <a href="https://www.gimp.org/" target="_blank" class="software-item">
+                    <span class="sw-name">GIMP</span>
+                    <span class="sw-alt">Retouche Photo</span>
+                </a>
+                <a href="https://inkscape.org/fr/" target="_blank" class="software-item">
+                    <span class="sw-name">Inkscape</span>
+                    <span class="sw-alt">Dessin Vectoriel</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-game', event)">
+            <div class="card-header">
+                <span class="icon">🎮</span>
+                <h2>Gaming</h2>
+                <p class="subtitle">Jouer sous Linux/PC</p>
+            </div>
+            <div class="software-list">
+                <a href="https://heroicgameslauncher.com/" target="_blank" class="software-item">
+                    <span class="sw-name">Heroic Launcher</span>
+                    <span class="sw-alt">Epic/GOG Games</span>
+                </a>
+                <a href="https://obsproject.com/fr" target="_blank" class="software-item">
+                    <span class="sw-name">OBS Studio</span>
+                    <span class="sw-alt">Streaming</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-search', event)">
+            <div class="card-header">
+                <span class="icon">🔍</span>
+                <h2>Recherche</h2>
+                <p class="subtitle">Naviguer & Comprendre</p>
+            </div>
+            <div class="software-list">
+                <a href="https://www.mozilla.org/fr/firefox/new/" target="_blank" class="software-item">
+                    <span class="sw-name">Firefox</span>
+                    <span class="sw-alt">Navigateur Web</span>
+                </a>
+                <a href="https://www.zotero.org/" target="_blank" class="software-item">
+                    <span class="sw-name">Zotero</span>
+                    <span class="sw-alt">Bibliographie</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-social', event)">
+            <div class="card-header">
+                <span class="icon">💬</span>
+                <h2>Sociable</h2>
+                <p class="subtitle">Communiquer librement</p>
+            </div>
+            <div class="software-list">
+                <a href="https://signal.org/fr/" target="_blank" class="software-item">
+                    <span class="sw-name">Signal</span>
+                    <span class="sw-alt">Messagerie</span>
+                </a>
+                <a href="https://joinmastodon.org/fr" target="_blank" class="software-item">
+                    <span class="sw-name">Mastodon</span>
+                    <span class="sw-alt">Réseau Social</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="mentality-card" onclick="openModal('modal-edu', event)">
+            <div class="card-header">
+                <span class="icon">🎓</span>
+                <h2>Éducation</h2>
+                <p class="subtitle">Apprendre & Enseigner</p>
+            </div>
+            <div class="software-list">
+                <a href="https://moodle.org/?lang=fr" target="_blank" class="software-item">
+                    <span class="sw-name">Moodle</span>
+                    <span class="sw-alt">Cours en ligne</span>
+                </a>
+                <a href="https://gcompris.net/index-fr.html" target="_blank" class="software-item">
+                    <span class="sw-name">GCompris</span>
+                    <span class="sw-alt">Pour enfants</span>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="modal-trend" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-trend')">&times;</button>
+        <div class="modal-header">
+            <h2>✨ Les Pépites du Moment</h2>
+            <p>Des logiciels modernes qui révolutionnent leurs domaines.</p>
+        </div>
+        <div class="modal-list">
+            <a href="https://penpot.app/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/penpot" alt="Logo Penpot">
+                <div class="modal-item-text">
+                    <h3>Penpot</h3>
+                    <p>L'alternative libre à Figma. Design et prototypage d'interface en équipe.</p>
+                </div>
+            </a>
+            <a href="https://localsend.org/" target="_blank" class="modal-item">
+                <img src="https://avatars.githubusercontent.com/u/108050637?s=200&v=4" alt="Logo LocalSend">
+                <div class="modal-item-text">
+                    <h3>LocalSend</h3>
+                    <p>Partagez des fichiers entre PC, Mac, Android et iPhone instantanément (AirDrop universel).</p>
+                </div>
+            </a>
+            <a href="https://rustdesk.com/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/rustdesk" alt="Logo RustDesk">
+                <div class="modal-item-text">
+                    <h3>RustDesk</h3>
+                    <p>Prise de main à distance sécurisée. L'alternative moderne à TeamViewer.</p>
+                </div>
+            </a>
+            <a href="https://immich.app/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/immich" alt="Logo Immich">
+                <div class="modal-item-text">
+                    <h3>Immich</h3>
+                    <p>Sauvegarde de photos et vidéos hautes performances (Alternative à Google Photos).</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-prod" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-prod')">&times;</button>
+        <div class="modal-header">
+            <h2>🚀 Outils de Productivité Étendus</h2>
+            <p>Alternatives puissantes pour le bureau et l'organisation.</p>
+        </div>
+        <div class="modal-list">
+            <a href="https://fr.libreoffice.org/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/libreoffice" alt="Logo LibreOffice">
+                <div class="modal-item-text">
+                    <h3>LibreOffice</h3>
+                    <p>L'alternative complète à Microsoft Office (Word, Excel, PowerPoint).</p>
+                </div>
+            </a>
+            <a href="https://cryptpad.fr/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/cryptpad" alt="Logo CryptPad">
+                <div class="modal-item-text">
+                    <h3>CryptPad</h3>
+                    <p>Suite collaborative en temps réel et chiffrée (Google Docs sécurisé).</p>
+                </div>
+            </a>
+            <a href="https://standardnotes.com/" target="_blank" class="modal-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Standard_Notes_-_Icon.png" alt="Logo Standard Notes">
+                <div class="modal-item-text">
+                    <h3>Standard Notes</h3>
+                    <p>Notes privées qui se synchronisent sur tous vos appareils.</p>
+                </div>
+            </a>
+            <a href="https://www.thunderbird.net/fr/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/thunderbird" alt="Logo Thunderbird">
+                <div class="modal-item-text">
+                    <h3>Thunderbird</h3>
+                    <p>Gestionnaire de mails performant et respectueux de la vie privée.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-crea" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-crea')">&times;</button>
+        <div class="modal-header">
+            <h2>🎨 Studio Créatif Libre</h2>
+            <p>Tout pour l'image, le son et la vidéo.</p>
+        </div>
+        <div class="modal-list">
+            <a href="https://krita.org/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/krita" alt="Logo Krita">
+                <div class="modal-item-text">
+                    <h3>Krita</h3>
+                    <p>Peinture numérique et animation 2D. Indispensable pour les artistes.</p>
+                </div>
+            </a>
+            <a href="https://www.blender.org/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/blender" alt="Logo Blender">
+                <div class="modal-item-text">
+                    <h3>Blender</h3>
+                    <p>La référence mondiale pour la 3D, l'animation et le montage.</p>
+                </div>
+            </a>
+            <a href="https://www.shotcut.org/" target="_blank" class="modal-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Biglinux-Icons_%E2%80%93_org.shotcut.Shotcut.svg" alt="Logo Shotcut">
+                <div class="modal-item-text">
+                    <h3>Shotcut</h3>
+                    <p>Montage vidéo complet supportant la 4K.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-game" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-game')">&times;</button>
+        <div class="modal-header">
+            <h2>🎮 Gaming Open Source</h2>
+            <p>Jouer sous Linux n'a jamais été aussi simple.</p>
+        </div>
+        <div class="modal-list">
+            <a href="https://lutris.net/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/lutris" alt="Logo Lutris">
+                <div class="modal-item-text">
+                    <h3>Lutris</h3>
+                    <p>Plateforme unifiée pour vos jeux (Steam, GOG, Humble Bundle...).</p>
+                </div>
+            </a>
+            <a href="https://www.minetest.net/" target="_blank" class="modal-item">
+                <img src="https://docs.luanti.org/images/luanti/Luanti_logo.png" alt="Logo Minetest">
+                <div class="modal-item-text">
+                    <h3>Minetest</h3>
+                    <p>Moteur de jeu voxel infini, alternative libre à Minecraft.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-search" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-search')">&times;</button>
+        <div class="modal-header">
+            <h2>🔍 Recherche et Savoir</h2>
+        </div>
+        <div class="modal-list">
+            <a href="https://www.qwant.com/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/qwant" alt="Logo Qwant">
+                <div class="modal-item-text">
+                    <h3>Qwant</h3>
+                    <p>Moteur de recherche qui ne trace pas vos données.</p>
+                </div>
+            </a>
+            <a href="https://kiwix.org/fr/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/kiwix" alt="Logo Kiwix">
+                <div class="modal-item-text">
+                    <h3>Kiwix</h3>
+                    <p>Accédez à Wikipédia et des milliers de ressources hors-ligne.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-social" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-social')">&times;</button>
+        <div class="modal-header">
+            <h2>💬 Communication Libre</h2>
+        </div>
+        <div class="modal-list">
+            <a href="https://element.io/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/element" alt="Logo Element">
+                <div class="modal-item-text">
+                    <h3>Element</h3>
+                    <p>Messagerie sécurisée et décentralisée (Matrix).</p>
+                </div>
+            </a>
+            <a href="https://jitsi.org/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/jitsi" alt="Logo Jitsi">
+                <div class="modal-item-text">
+                    <h3>Jitsi Meet</h3>
+                    <p>Visioconférence gratuite sans inscription.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="modal-edu" class="modal-overlay">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal('modal-edu')">&times;</button>
+        <div class="modal-header">
+            <h2>🎓 Éducation Ouverte</h2>
+        </div>
+        <div class="modal-list">
+            <a href="https://ankiweb.net/" target="_blank" class="modal-item">
+                <img src="https://cdn.simpleicons.org/anki" alt="Logo Anki">
+                <div class="modal-item-text">
+                    <h3>Anki</h3>
+                    <p>Apprenez tout par cœur grâce aux cartes mémoire (Flashcards).</p>
+                </div>
+            </a>
+            <a href="https://musescore.org/fr" target="_blank" class="modal-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/MuseScore_logo.png" alt="Logo MuseScore">
+                <div class="modal-item-text">
+                    <h3>MuseScore</h3>
+                    <p>Création et lecture de partitions musicales.</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+<footer class="site-footer">
+    <p>&copy; 2025 ESI'DEV</p>
+    <p>
+        Ce site est un logiciel libre sous licence
+        <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">AGPL v3.0</a>.
+        <br>
+        <span class="source-link">
+                Code source disponible sur
+                <a href="https://github.com/lukasdamour/ndi_national_esidev" target="_blank">Github</a>
+            </span>
+    </p>
+</footer>
+</body>
+</html>

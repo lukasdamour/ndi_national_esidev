@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu NIRD – Construis ton numérique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Ton style global -->
+    <link rel="stylesheet" href="./Style/jeu.css">
+
+    <!-- Style du jeu -->
+    <link rel="stylesheet" href="jeu.css">
+
+    <!-- Script du jeu -->
+    <script defer src="jeu.js"></script>
+</head>
+
+<body>
+<header>
+    <img src="img/logo+text512px.png" alt="Logo NIRD">
+    <h1>Jeu NIRD – Construis ton numérique</h1>
+</header>
+
+<main class="game-wrapper">
+    <div class="game-header">
+        <h1>Fais tes choix… et observe leur impact</h1>
+        <p class="game-intro">
+            Choisis différentes stratégies numériques.  
+            Chaque choix modifie tes <strong>statistiques</strong> :
+            liberté, dépendance, prix, travail, entretien.
+        </p>
+    </div>
+
+    <!-- Carte de jeu -->
+    <section class="game-card">
+        <h2 id="scenario-title"></h2>
+        <p id="scenario-text"></p>
+
+        <div class="options-grid" id="options-container">
+            <!-- Boutons générés par JS -->
+        </div>
+
+        <div class="choice-feedback" id="choice-feedback">
+            <strong>Conséquences de ton choix</strong>
+            <p id="choice-text"></p>
+        </div>
+
+        <button class="next-btn" id="next-btn" style="display:none;">
+            Étape suivante →
+        </button>
+
+        <div class="end-screen" id="end-screen" style="display:none;">
+            <span class="tag-badge" id="end-tag"></span>
+            <h3 id="end-title"></h3>
+            <p id="end-description"></p>
+
+            <button class="next-btn" id="restart-btn">
+                Rejouer
+            </button>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-panel">
+        <h2>Tes statistiques</h2>
+        
+        <!-- Barre d'alignement NIRD -->
+        <div class="nird-alignment-bar">
+            <div class="nird-alignment-label">Alignement NIRD</div>
+            <div class="alignment-meter">
+                <div id="alignment-fill" class="alignment-fill" style="width: 50%;">
+                    <span class="alignment-percentage" id="alignment-percentage">50%</span>
+                </div>
+            </div>
+            <div class="alignment-description" id="alignment-description">
+                Choix équilibré
+            </div>
+        </div>
+    </section>
+
+    <p class="back-link">
+        ← <a href="index.html">Retour à l’accueil</a>
+    </p>
+</main>
+<footer class="site-footer">
+    <p>&copy; 2025 ESI'DEV</p>
+    <p>
+        Ce site est un logiciel libre sous licence
+        <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">AGPL v3.0</a>.
+        <br>
+        <span class="source-link">
+                Code source disponible sur
+                <a href="https://github.com/lukasdamour/ndi_national_esidev" target="_blank">Github</a>
+            </span>
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>La NIRDvolution</title>
+        <link rel="stylesheet" href="Style/style.css">
+        <script src="main.js"></script>
+    </head>
+    <body>
+        <header>
+            <img src="img/logo+text512px.png" alt="Logo">
+            <!--<h1>Save your device</h1>-->
+        </header>
+
+        <div class="typing-container">
+            <span class="typing-text"><span class="highlight">La NIRDvolution&nbsp;</span></span>
+        </div>
+
+        <main class="content-wrapper">
+            <header class="search-header-central">
+                <h1 class="faq-title">Bienvenue, comment pouvons-nous vous aider ?</h1>
+                <div class="search-and-faq-container">
+                    <div class="search-container">
+                        <input type="search" id="main-search-input" placeholder="Rechercher une question ou explorer nos FAQ..." class="search-input">
+                        <button class="search-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </button>
+                        <div id="search-suggestions" class="suggestions-dropdown"></div>
+                    </div>
+
+                    <div class="faq-dropdown-container">
+                        <h3>Questions Fréquentes (Accès Rapide)</h3>
+                        <div id="faq-results-list"></div>
+                        <div class="accordion-item" data-question="mot de passe">
+                            <button class="faq-link">Comment puis-je réinitialiser mon mot de passe ?</button>
+                        </div>
+                        <div class="accordion-item" data-question="modes de paiement">
+                            <button class="faq-link">Quels sont les modes de paiement acceptés ?</button>
+                        </div>
+                        <div class="accordion-item" data-question="support client">
+                            <button class="faq-link">Comment contacter le support client ?</button>
+                        </div>
+                    </div>
+                    <script src="global_search.js"></script>
+                </div>
+            </header>
+
+            <div class="page-center">
+                <div class="cards-wrapper">
+                    <div class="cards-container">
+                        <div class="cards" id="ordinateur" onclick="window.location.href='ordi_home.html'">
+                            <img src="img/computer.png" alt="Ordinateur">
+                            <h2>Ordinateur</h2>
+                        </div>
+                        <div class="cards" id="telephone" onclick="window.location.href='phone_home.html'">
+                            <img src="img/smartphone.png" alt="Téléphone">
+                            <h2>Téléphone</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <div class="btn-primary-container">
+            <a href="jeu.html" class="btn-primary">Appliques tu la démarche NIRD</a>
+
+            <a href="productivite.html" class="btn-primary">La Boîte à Outils NIRD</a>
+        </div>
+
+
+                <!-- SECTION EXPLICATION NIRD POUR LES CURIEUX -->
+        <section class="info-panels" id="nird">
+            <h2 class="info-title">La démarche NIRD, c’est quoi ?</h2>
+            <div class="panels-grid">
+                <div class="info-panel">
+                    <h3>Numérique Inclusif</h3>
+                    <p>
+                        La NIRD vise à réduire les inégalités d’accès au numérique : en prolongeant
+                        la vie du matériel, en reconditionnant les appareils et en favorisant les
+                        logiciels libres, on permet à davantage de personnes d’être équipées.
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>Numérique Responsable</h3>
+                    <p>
+                        Chaque appareil a un coût environnemental (extraction de matières rares,
+                        fabrication, transport, déchets). La démarche propose de réfléchir avant
+                        d’acheter, de réparer et de réemployer pour limiter cette empreinte.
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>Numérique Durable</h3>
+                    <p>
+                        Plutôt que d’entrer dans un cycle “j’achète / je jette”, la NIRD encourage
+                        des usages durables : mutualisation des ressources, choix de solutions
+                        pérennes, et autonomie numérique grâce aux communs et au libre.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+                <!-- SECTION : COMMENT AGIR DANS MON ÉTABLISSEMENT -->
+        <section class="info-panels" id="agir">
+            <h2 class="info-title">Comment agir dans mon établissement ?</h2>
+            <div class="panels-grid">
+                <div class="info-panel">
+                    <h3>1. Faire l’inventaire</h3>
+                    <p>
+                        Lister les ordinateurs, tablettes, vidéoprojecteurs, imprimantes…
+                        Repérer ce qui est vraiment en panne et ce qui est simplement “trop lent”.
+                        C’est la base pour savoir quoi reconditionner.
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>2. Tester le reconditionnement</h3>
+                    <p>
+                        Choisir quelques appareils pilotes : ajout de RAM, changement de disque,
+                        installation d’une distribution Linux. On mesure les gains avant de
+                        généraliser à tout le parc.
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>3. Impliquer la communauté</h3>
+                    <p>
+                        Associer élèves, enseignants, direction, agents techniques, éco-délégués…
+                        La NIRD fonctionne mieux quand tout le monde comprend les enjeux et
+                        participe aux décisions.
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>4. Documenter et partager</h3>
+                    <p>
+                        Rédiger des fiches pratiques, prendre des photos avant/après, publier des
+                        tutoriels et des scripts. Ces ressources peuvent ensuite être partagées
+                        avec d’autres établissements.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+                <!-- SECTION : POUR ALLER PLUS LOIN (LIENS NIRD) -->
+        <section class="info-panels" id="ressources-nird">
+            <h2 class="info-title">Pour aller plus loin avec la NIRD</h2>
+            <div class="panels-grid">
+                <div class="info-panel">
+                    <h3>Découvrir la démarche</h3>
+                    <p>
+                        Comprendre l’origine du projet, ses objectifs et ses principes :
+                        <br>
+                        <a href="https://nird.forge.apps.education.fr/pourquoi/" target="_blank">
+                            Pourquoi la NIRD ?
+                        </a><br>
+                        <a href="https://nird.forge.apps.education.fr/demarche/" target="_blank">
+                            La démarche en détail
+                        </a>
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>Reconditionnement et Linux</h3>
+                    <p>
+                        Ressources pour prolonger la vie des appareils :
+                        <br>
+                        <a href="https://nird.forge.apps.education.fr/reconditionnement/" target="_blank">
+                            Reconditionnement du matériel
+                        </a><br>
+                        <a href="https://nird.forge.apps.education.fr/linux/" target="_blank">
+                            Utiliser Linux dans l’éducation
+                        </a>
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>Outils et collectivit&eacute;s</h3>
+                    <p>
+                        Boîte à outils et exemples de déploiement :
+                        <br>
+                        <a href="https://nird.forge.apps.education.fr/tools/" target="_blank">
+                            Outils et ressources
+                        </a><br>
+                        <a href="https://nird.forge.apps.education.fr/collectivites/" target="_blank">
+                            Partenaires et collectivités
+                        </a>
+                    </p>
+                </div>
+                <div class="info-panel">
+                    <h3>Pilotes et retours d’expérience</h3>
+                    <p>
+                        Découvrir des projets déjà lancés dans des établissements :
+                        <br>
+                        <a href="https://nird.forge.apps.education.fr/pilotes/" target="_blank">
+                            Établissements pilotes
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <p>&copy; 2025 ESI'DEV</p>
+            <p>
+                Ce site est un logiciel libre sous licence
+                <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">AGPL v3.0</a>.
+                <br>
+                <span class="source-link">
+                Code source disponible sur
+                <a href="https://github.com/lukasdamour/ndi_national_esidev" target="_blank">Github</a>
+            </span>
+            </p>
+        </footer>
+    </body>
+</html>
